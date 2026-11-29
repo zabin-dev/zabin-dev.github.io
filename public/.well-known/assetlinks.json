@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.orcaes.prelovedjo",
+      "sha256_cert_fingerprints":
+        ["E5:66:54:F3:47:B8:5B:2E:89:78:7F:57:56:72:E0:0A:25:71:2A:AB:CB:87:8F:8C:DE:78:75:2B:69:75:76:7D"]
+    }
+  }
+]
