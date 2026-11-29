@@ -13,9 +13,13 @@ exports.handler = async (event) => {
       const data = await res.json();
       const f = data.fields || {};
       if (f.title?.stringValue) title = f.title.stringValue;
-      if (f.imageUrl?.stringValue) image = f.imageUrl.stringValue;
-      else if (f.images?.arrayValue?.values?.[0]?.stringValue) image = f.images.arrayValue.values[0].stringValue;
-      else if (f.imageUrls?.arrayValue?.values?.[0]?.stringValue) image = f.imageUrls.arrayValue.values[0].stringValue;
+
+      // Item image - your real fields: photos[] first, then thumbnailUrl
+      if (f.photos?.arrayValue?.values?.[0]?.stringValue) {
+        image = f.photos.arrayValue.values[0].stringValue;
+      } else if (f.thumbnailUrl?.stringValue) {
+        image = f.thumbnailUrl.stringValue;
+      }
     } catch (e) {}
   }
 
