@@ -12,7 +12,7 @@ exports.handler = async (event) => {
       const res = await fetch(url);
       const data = await res.json();
       const f = data.fields || {};
-      if (f.title?.stringValue) title = f.title.stringValue;
+      if (f.title?.stringValue) title = f.title.stringValue + " - دكان";
 
       // Item image - your real fields: photos[] first, then thumbnailUrl
       if (f.photos?.arrayValue?.values?.[0]?.stringValue) {
