@@ -29,9 +29,12 @@ exports.handler = async (event) => {
 <meta charset="utf-8">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${title}">
+<meta property="og:description" content="شوف المنتج في تطبيق دكان - بيع واشتري من مكان واحد">
+<meta property="og:site_name" content="دكان">
 <meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="شوف المنتج في تطبيق دكان - بيع واشتري من مكان واحد">
 <meta name="twitter:image" content="${image}">
 <title>${title} - دكان</title>
 <script>
